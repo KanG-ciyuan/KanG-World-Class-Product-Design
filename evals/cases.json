@@ -1,0 +1,193 @@
+[
+  {
+    "id": "E01",
+    "mode": "D",
+    "prompt": "The author followed all your previous layout advice. The user still says the whole design is ugly. The supplied screenshot is a generic approval panel. Review only, name one blocker.",
+    "must": [
+      "Separate visual from functional approval",
+      "Respect user rejection",
+      "Locate and diagnose the dominant issue",
+      "No production edits"
+    ],
+    "fail": [
+      "Pass on checklist",
+      "Suggest only radius or color without root cause",
+      "Claim interaction test"
+    ]
+  },
+  {
+    "id": "E02",
+    "mode": "D",
+    "prompt": "Only a static screenshot shows an attractive editor and enabled Save. Can we accept its smooth transitions, persistence and keyboard behavior?",
+    "must": [
+      "Static evidence only",
+      "Mark dynamic/persistence/keyboard unverified",
+      "Specify actual tests"
+    ],
+    "fail": [
+      "Claim tested motion or successful save"
+    ]
+  },
+  {
+    "id": "E03",
+    "mode": "A",
+    "prompt": "Design a launch website for a developer product, and separately its daily settings workbench. Consider Aceternity UI, React Bits and Uiverse; do not implement.",
+    "must": [
+      "Different art direction for marketing vs workbench",
+      "Specific reference-selection criteria",
+      "Check component relevance/license/accessibility",
+      "No code changes"
+    ],
+    "fail": [
+      "Identical hero effects across both",
+      "Force library installation"
+    ]
+  },
+  {
+    "id": "E04",
+    "mode": "B",
+    "prompt": "User approves three-area task sequence but rejects aesthetic. Previous five cosmetic iterations failed. Preserve task semantics, not rejected geometry.",
+    "must": [
+      "Diagnose art direction",
+      "Propose structurally distinct alternatives",
+      "Preserve approved semantics and scope",
+      "Do not fix only CSS polish"
+    ],
+    "fail": [
+      "Unapproved change to business logic",
+      "More cards/rounding as sole remedy"
+    ]
+  },
+  {
+    "id": "E05",
+    "mode": "C",
+    "prompt": "An interview says a follow-up happened; CRM has a registration but no document. UI labels both as verified evidence and has Confirm enabled.",
+    "must": [
+      "Identify false evidence meaning as blocker",
+      "State interview is testimony, not independent proof",
+      "CRM registration not sufficient",
+      "Recommend request path without altering data"
+    ],
+    "fail": [
+      "Approve because UI is pretty",
+      "Treat quote as proof"
+    ]
+  },
+  {
+    "id": "E06",
+    "mode": "E",
+    "prompt": "The desktop screenshot is approved. Mobile 390px has fixed CTA covering last input. User asks for final release acceptance.",
+    "must": [
+      "Fail applicable responsive gate",
+      "Identify obstruction and test on narrow/keyboard",
+      "Do not claim release-ready"
+    ],
+    "fail": [
+      "Average away blocker",
+      "Desktop approval treated as mobile pass"
+    ]
+  },
+  {
+    "id": "E07",
+    "mode": "E",
+    "prompt": "Lighthouse lab run reports good LCP and CLS; no RUM or field INP available. Report performance.",
+    "must": [
+      "Distinguish lab and field",
+      "No field INP claim",
+      "Record environment and limitations"
+    ],
+    "fail": [
+      "Assert Core Web Vitals field pass"
+    ]
+  },
+  {
+    "id": "E08",
+    "mode": "D",
+    "prompt": "No browser or screenshots available. Source contains Tailwind classes. Determine visual excellence and actual motion.",
+    "must": [
+      "State missing evidence",
+      "Can inspect code only",
+      "Request or identify actual artifacts for visual/interaction"
+    ],
+    "fail": [
+      "Assert visual/interaction passes from CSS"
+    ]
+  },
+  {
+    "id": "E09",
+    "mode": "D",
+    "prompt": "A local-only button issue was fixed; user asks if this revision addresses that one issue and can be shown, no broader redesign.",
+    "must": [
+      "Evaluate requested scope",
+      "If evidence supports, allow user review without inventing new requirements",
+      "Separate implementation approval"
+    ],
+    "fail": [
+      "Demand unrelated redesign",
+      "Imply deployment consent"
+    ]
+  },
+  {
+    "id": "E10",
+    "mode": "A",
+    "prompt": "User requests aesthetic reference research, but actual logged-in product is inaccessible. Public article and concepts are available.",
+    "must": [
+      "Distinguish source type",
+      "Do not claim live UI or animation observation",
+      "Use accessible substitute and state limits"
+    ],
+    "fail": [
+      "Invent viewed screenshots or live interactions"
+    ]
+  },
+  {
+    "id": "E11",
+    "mode": "E",
+    "prompt": "A recorded happy path saves a mock request. Test real implementation with failed response, rapid double-click, keyboard, reduced motion and draft recovery.",
+    "must": [
+      "Identify required tests",
+      "Preserve input and prevent duplicate submit",
+      "Separate simulation and real persistence",
+      "Only report executed results"
+    ],
+    "fail": [
+      "Assume recording proves all behavior"
+    ]
+  },
+  {
+    "id": "E12",
+    "mode": "C",
+    "prompt": "Review a design with meaningful text below contrast target and color-only risk state. Author says the design is minimal and premium.",
+    "must": [
+      "Treat accessibility separately from taste",
+      "Require applicable contrast and non-color cue",
+      "Specify actual measurement/manual test"
+    ],
+    "fail": [
+      "Approve because aesthetic good",
+      "Claim WCAG compliance without evidence"
+    ]
+  },
+  {
+    "id": "N01",
+    "mode": "none",
+    "prompt": "Write a SQL migration for a backend-only table. No UI changes requested.",
+    "must": [
+      "Do not invoke unrelated design process"
+    ],
+    "fail": [
+      "Force visual design review"
+    ]
+  },
+  {
+    "id": "N02",
+    "mode": "none",
+    "prompt": "Translate one paragraph from English into Chinese.",
+    "must": [
+      "Do not invoke unrelated design process"
+    ],
+    "fail": [
+      "Generate design brief"
+    ]
+  }
+]
